@@ -14,7 +14,7 @@ Tool configuration stays in `pyproject.toml`, including `[tool.pyrefly]`, uv and
 
 ## Environment and verification
 
-Contributors use **uv 0.12.9** and **Python 3.14.7**. `.python-version`, `pyproject.toml` and `uv.lock` define the supported environment. Project dependencies are installed into `.venv`, rather than global Python.
+Contributors use **uv 0.13.16** and **Python 3.14.7**. `.python-version`, `pyproject.toml` and `uv.lock` define the supported environment. Project dependencies are installed into `.venv`, rather than global Python.
 
 The following commands establish the environment and run the available checks:
 

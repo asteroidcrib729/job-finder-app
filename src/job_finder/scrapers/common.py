@@ -76,6 +76,7 @@ def get_public(url, domains, timeout=12, session=None, attempts=2):
     for redirect in range(4):
         if not host_allowed(current, domains):
             raise SourceError("unsupported", "unexpected_redirect_host")
+        response = None
         for attempt in range(attempts):
             try:
                 response = client.get(current, timeout=(5, timeout), allow_redirects=False)
@@ -92,6 +93,8 @@ def get_public(url, domains, timeout=12, session=None, attempts=2):
                 time.sleep(max(0, delay) if delay is not None else 1)
                 continue
             break
+        if response is None:
+            raise SourceError("failed", "no_response")
         if response.status_code in {301, 302, 303, 307, 308}:
             current = urljoin(current, response.headers.get("Location", ""))
             continue
