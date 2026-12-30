@@ -2,10 +2,10 @@
   "adaptive:linkedin_details": {
     "request_limit": 4,
     "delay_seconds": 10,
-    "updated_at": "2026-12-30T06:41:01.123101+00:00"
+    "updated_at": "2026-12-30T17:05:34.840993+00:00"
   },
   "attempt:linkedin_details": {
-    "last_attempt": "2026-12-30T06:41:01.123101+00:00",
+    "last_attempt": "2026-12-30T17:05:34.840993+00:00",
     "reason": "blocked"
   },
   "attempt:posts:duckduckgo": {
@@ -18,19 +18,60 @@
   },
   "cache:linkedin": {
     "entries": {},
-    "updated_at": "2026-12-30T06:41:01.123101+00:00"
+    "updated_at": "2026-12-30T17:05:34.840993+00:00"
   },
   "cache:posts": {
-    "entries": {},
-    "updated_at": "2026-12-30T06:41:01.855538+00:00"
+    "entries": {
+      "https://www.linkedin.com/posts/alphamorganbank-satisfyingbanking-graduatetraineeprogramme-share-7534569507999121408-RSkP": {
+        "fetched_at": "2026-12-30T17:05:35.145428+00:00",
+        "payload": {
+          "status": "active",
+          "text": "Ready to turn your ambition into impact?\n\nThe 6th Cohort of the Alpha Morgan Bank Graduate Trainee Programme is your opportunity to learn, grow and make your mark.\n\nTake the first step. Register through the link.\nhttps://lnkd.in/etZJTf_F\n\n#AlphaMorganBank #SatisfyingBanking #GraduateTraineeProgramme #CareerGrowth",
+          "posted_at": "2026-12-04T10:49:16.444Z"
+        }
+      },
+      "https://www.linkedin.com/posts/amanshafaqat_11-vidizmo-jobs-and-vacancies-in-karachi-activity-7540035858653995008-drjf": {
+        "fetched_at": "2026-12-30T17:05:35.145428+00:00",
+        "payload": {
+          "status": "active",
+          "text": "🚀 5 Software Engineering & AI Opportunities in Pakistan to Explore Before 2027\nLooking to start your career in software engineering, AI, or cybersecurity?\nHere are 5 opportunities currently listed as open for final-year students, fresh graduates, and early-career developers. Some are remote, while others are based in Karachi or Islamabad.\n💻 1. Graduate Trainee Program 2027 | VIDIZMO\n📍 Karachi | On-site\n⏳ 6-month programme starting January 2027\n🎯 Final-year BSCS, AI, and Software Engineering students\n🧑‍💻 Development and Product tracks\n💰 Monthly stipend offered; amount not specified\n🌟 Opportunity for full-time employment after completion\n🔗 https://lnkd.in/dzjQZr8d\n🤖 2. Graduate Program 2027 | Kodifly\n📍 Islamabad | NSTP, NUST | On-site\n🎯 2026 graduates with less than one year of full-time experience and students graduating in 2027\n🧑‍💻 AI Software Engineering, backend development, APIs, Python, data pipelines, and AI integration\n💰 Competitive salary\n🔗 https://lnkd.in/dBBj69pT\n⚙️ 3. Software Engineering Intern | Genifem\n📍 Remote | Pakistan\n⏳ 90-day performance-based internship\n🧑‍💻 Python, Node.js, REST APIs, AI automation, and integrations\n🎯 Current students and recent graduates with demonstrable projects\n💰 Monthly payment in USD; amount not specified\n🌟 Potential full-time conversion based on performance\n🔗 https://lnkd.in/d4K_pvHb\n🔐 4. Engineering & Cybersecurity Internships | 5YBER\n📍 Islamabad or Remote\n🎯 Final-year students and fresh graduates, depending on the track\n🧑‍💻 Opportunities include:\n• Full-Stack Engineering: React, Next.js, FastAPI, PostgreSQL\n• AppSec & Pentesting: OWASP, Burp Suite, web and API security\n• AI Security: LLM security, prompt injection, and red teaming\n• AI Engineering, QA, and DevOps\n📌 Requirements vary by role. Internship compensation is not specified.\n🔗 https://lnkd.in/d3KYsD-n\n🌐 5. Software Development Trainee | Systemapic\n📍 Remote | Pakistan\n💰 PKR 20,000–25,000/month\n🕒 Monday–Friday, 9 AM–6 PM PKT\n🧑‍💻 Software development, APIs, webhooks, automation, CRM/ERP integrations, and AI-powered solutions\n🎯 Candidates interested in software development and automation\n🔗 https://lnkd.in/dVjbKsZ6\n━━━━━━━━━━━━━━━━━━\n📌 Before applying: Read the complete job description and confirm the latest application status, working arrangements, and compensation. Some employers have not published a closing date or exact stipend.\n💬 Which track are you most interested in: Software Engineering, AI, or Cybersecurity?\n♻️ Share this with someone preparing to enter the tech industry.\nFollow for more verified jobs, internships, scholarships, and early-career opportunities.\n#SoftwareEngineering #FreshGraduates #TechJobsPakistan #Internships #Cybersecurity",
+          "posted_at": "2026-12-19T12:50:35.794Z"
+        }
+      },
+      "https://www.linkedin.com/posts/davidtearse_today-were-announcing-karman-industries-activity-7537164272729194497-aXJJ": {
+        "fetched_at": "2026-12-30T17:05:35.145428+00:00",
+        "payload": {
+          "status": "active",
+          "text": "Today, we’re announcing\nKarman Industries\n’ $320M Series B at a $1.6B valuation, co-led by\nInterlagos\nand\nRiot Ventures\n, with participation from\nGoogle\n,\nMicrosoft\n,\nVertiv\n,\nJane Street\n,\nActivate Capital\n,\nAmbition Capital\n,\nB Capital\n,\nCloudHQ, LLC\n,\nSunflower Capital\n,\nUnmatched Ventures\n,\nWinterfell Capital\n, and\nWonder Ventures\n.\n\nFor decades, the industry has relentlessly pursued Moore’s Law at the chip level. It’s time we bring that same engineering discipline to the infrastructure around it.\n\nThe ability to scale AI is increasingly constrained by power, heat, water, and the labor required to build data centers. Yet much of the underlying infrastructure was designed for a different era.\n\nWe’re changing that.\n\nOur team of engineers from SpaceX, Rocket Lab, Tesla, and GE has brought decades of advancements in turbomachinery, thermodynamics, and manufacturing to reimagine data center infrastructure from first principles.\n\nOur first product, the Heat Processing Unit (HPU), replaces five legacy chillers with a single, factory-built 10MW system, delivering:\n\n•80% smaller mechanical footprint\n•75% fewer installation labor hours\n•10%+ lower electricity consumption\n•10%+ faster data center build time\n•0 water consumption\n\nWhile much of the industry relies on being integrators or outsourcing manufacturing, we're taking a fundamentally different approach. Drawing from the SpaceX playbook, we're vertically integrating across turbomachinery, heat exchangers, power electronics, and final assembly. By owning both engineering and manufacturing, we can iterate faster, drive down costs, and scale at a pace that would otherwise be impossible.\n\nToday, we're also unveiling Gigawerx-1, our 150k-square-foot manufacturing site in Torrance, CA designed to produce 2GW of HPUs annually. With  3GW+ of customer demand, we're now focused on manufacturing and delivering these systems at scale.\n\nBut the HPU is just the beginning. Our core technologies have applications across the entire thermal and power infrastructure stack of a data center. Our next product, the Regenerative HPU, will turn waste heat from on-site power generation into additional electricity or to drive the cooling process. We have an ambitious product roadmap extending well beyond cooling.\n\nTwo of the most valuable assets in the decades ahead will be compute and the ability to manufacture advanced hardware at scale. We sit at the intersection of both.\n\nA little over two years ago,\nChiranjeev\nand I started Karman with the conviction that some of the world's biggest infrastructure challenges could be solved by bringing world-class engineering and advanced manufacturing to industries that had seen too little of either.\nIt's incredible to see how far we've come, but even more exciting to think about what lies ahead.\n\nTo our team, customers, and investors: thank you for sharing our conviction.\n\nWe're building the thermal and power infrastructure layer of AI, here in LA.\n\nRead more in today's exclusive from Bloomberg.",
+          "posted_at": ""
+        }
+      },
+      "https://www.linkedin.com/posts/kennethchukwuma_agriculturecommunications-agriculturalscience-activity-7534425353621266432-C6mW": {
+        "fetched_at": "2026-12-30T17:05:35.145428+00:00",
+        "payload": {
+          "status": "active",
+          "text": "📢 CALL FOR PAPERS | Agriculture Communications – Advancing Agricultural Science Through Innovation! 🌱\nAre you working in agricultural science, animal nutrition, aquaculture, veterinary medicine or related fields? Here is an exciting publication opportunity!\n\nAgriculture Communications is an international, peer-reviewed, open-access journal sponsored by the Beijing Academy of Agriculture and Forestry Sciences and published in partnership with Elsevier.\n\n🔬 JOURNAL HIGHLIGHTS\nImpact Factor: 11.9\nRanked Q1 (2/95)\nIndexed in SCIE, Scopus and DOAJ\nQuarterly publication\nInternational platform for high-quality agricultural research.\n\n🌾 AREAS OF INTEREST\nThe journal welcomes research across a broad range of agricultural disciplines, including:\nAnimal Husbandry and Animal Nutrition\nAquaculture and Fisheries\nVeterinary Medicine\nCrop Science and Horticulture\nPlant Protection\nSmart Agriculture\nFood Science and Agricultural Engineering.\n\n📚 ARTICLE TYPES\nResearch Articles, Review Articles and Short Communications.\n\n🎉 PUBLICATION OPPORTUNITY\nThe promotional announcement highlights a 100% Article Processing Charge (APC) waiver until December 31, 2027. Please confirm eligibility and the applicable waiver period with the editorial office before submission.\n\n🌐 EXPLORE THE JOURNAL:\nhttps://lnkd.in/dV73X3HP\n\n📤 SUBMIT YOUR MANUSCRIPT:\nhttps://lnkd.in/dFAiTrZs\n\nWhether you are an established researcher, an early-career scientist or a PhD researcher, this is an opportunity to share your findings with the international agricultural research community.\nLet's promote scientific collaboration, innovation and excellence in agricultural research!\nFeel free to share this opportunity with fellow researchers and colleagues. 🤝\n#AgricultureCommunications #AgriculturalScience #Elsevier #OpenAccess #AnimalHusbandry #Aquaculture #AnimalNutrition #VeterinaryMedicine #ScientificPublishing #ResearchPublication",
+          "posted_at": "2026-12-04T01:16:27.155Z"
+        }
+      },
+      "https://www.linkedin.com/posts/mprince_do-not-ignore-this-do-not-underestimate-share-7534097962180788225-Mb_O": {
+        "fetched_at": "2026-12-30T17:05:35.145428+00:00",
+        "payload": {
+          "status": "active",
+          "text": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.",
+          "posted_at": ""
+        }
+      }
+    },
+    "updated_at": "2026-12-30T17:05:35.145428+00:00"
   },
   "cache:rozee": {
     "entries": {},
-    "updated_at": "2026-12-30T06:41:01.783226+00:00"
+    "updated_at": "2026-12-30T17:05:35.025894+00:00"
   },
   "feed:remotive": {
-    "last_attempt": "2026-12-30T06:41:05.497966+00:00",
-    "last_success": "2026-12-30T06:41:05.497966+00:00",
+    "last_attempt": "2026-12-30T17:05:43.596536+00:00",
+    "last_success": "2026-12-30T17:05:43.596536+00:00",
     "unique": 0,
     "qualified": 0,
     "review": 0,
@@ -38,8 +79,8 @@
     "full_descriptions": 0
   },
   "feed:wwr": {
-    "last_attempt": "2026-12-30T06:41:05.602628+00:00",
-    "last_success": "2026-12-30T06:41:05.602628+00:00",
+    "last_attempt": "2026-12-30T17:05:43.678793+00:00",
+    "last_success": "2026-12-30T17:05:43.678793+00:00",
     "unique": 0,
     "qualified": 0,
     "review": 0,
@@ -47,25 +88,25 @@
     "full_descriptions": 0
   },
   "health:posts:brave": {
-    "last_success": "2026-12-30T06:41:05.497638+00:00"
+    "last_success": "2026-12-30T17:05:37.713163+00:00"
   },
   "health:posts:duckduckgo": {
     "last_success": "2026-10-29T18:34:25.246089+00:00"
   },
   "health:posts:yahoo": {
-    "last_success": "2026-12-29T23:45:37.540404+00:00"
+    "last_success": "2026-12-30T17:05:38.109237+00:00"
   },
   "jobspy:05a7339ccbca312e": {
-    "last_success": "2026-12-29T23:44:58.040501+00:00",
-    "raw": 1,
-    "unique": 1,
+    "last_success": "2026-12-30T17:05:34.840851+00:00",
+    "raw": 0,
+    "unique": 0,
     "qualified": 0,
     "review": 0,
-    "rejected": 1,
-    "full_descriptions": 1
+    "rejected": 0,
+    "full_descriptions": 0
   },
   "jobspy:0930cd84b775eb4a": {
-    "last_success": "2026-12-29T23:44:49.812806+00:00",
+    "last_success": "2026-12-30T17:05:28.954170+00:00",
     "raw": 0,
     "unique": 0,
     "qualified": 0,
@@ -92,7 +133,7 @@
     "full_descriptions": 0
   },
   "jobspy:2ba684532f92b59e": {
-    "last_success": "2026-12-29T23:44:57.200060+00:00",
+    "last_success": "2026-12-30T17:05:34.184194+00:00",
     "raw": 0,
     "unique": 0,
     "qualified": 0,
@@ -110,7 +151,7 @@
     "full_descriptions": 25
   },
   "jobspy:300960d0b464f72c": {
-    "last_success": "2026-12-29T23:44:54.681019+00:00",
+    "last_success": "2026-12-30T17:05:32.451557+00:00",
     "raw": 2,
     "unique": 2,
     "qualified": 0,
@@ -137,7 +178,7 @@
     "full_descriptions": 25
   },
   "jobspy:3c6f90c1864a7fd4": {
-    "last_success": "2026-12-29T23:44:51.406829+00:00",
+    "last_success": "2026-12-30T17:05:30.089635+00:00",
     "raw": 0,
     "unique": 0,
     "qualified": 0,
@@ -155,12 +196,12 @@
     "full_descriptions": 25
   },
   "jobspy:41e87a037c362f54": {
-    "last_success": "2026-12-29T07:17:46.168112+00:00",
-    "raw": 17,
-    "unique": 17,
+    "last_success": "2026-12-30T17:05:16.693418+00:00",
+    "raw": 9,
+    "unique": 9,
     "qualified": 0,
-    "review": 3,
-    "rejected": 14,
+    "review": 2,
+    "rejected": 7,
     "full_descriptions": 0
   },
   "jobspy:456ba2f89bffd6b7": {
@@ -173,7 +214,7 @@
     "full_descriptions": 0
   },
   "jobspy:48eff308264948d5": {
-    "last_success": "2026-12-29T23:44:53.010659+00:00",
+    "last_success": "2026-12-30T17:05:31.228646+00:00",
     "raw": 0,
     "unique": 0,
     "qualified": 0,
@@ -182,7 +223,7 @@
     "full_descriptions": 0
   },
   "jobspy:4af583cbf609f6d2": {
-    "last_success": "2026-12-29T23:44:49.029034+00:00",
+    "last_success": "2026-12-30T17:05:28.378939+00:00",
     "raw": 0,
     "unique": 0,
     "qualified": 0,
@@ -245,13 +286,13 @@
     "full_descriptions": 0
   },
   "jobspy:75a6ec1c92addf72": {
-    "last_success": "2026-12-29T23:44:56.422380+00:00",
-    "raw": 1,
-    "unique": 1,
+    "last_success": "2026-12-30T17:05:33.603342+00:00",
+    "raw": 0,
+    "unique": 0,
     "qualified": 0,
     "review": 0,
-    "rejected": 1,
-    "full_descriptions": 1
+    "rejected": 0,
+    "full_descriptions": 0
   },
   "jobspy:7c683ac77a7891df": {
     "last_success": "2026-10-26T13:11:44.380239+00:00",
@@ -299,7 +340,7 @@
     "full_descriptions": 0
   },
   "jobspy:8bf5691f934003fc": {
-    "last_success": "2026-12-29T23:44:50.599675+00:00",
+    "last_success": "2026-12-30T17:05:29.525235+00:00",
     "raw": 0,
     "unique": 0,
     "qualified": 0,
@@ -326,7 +367,7 @@
     "full_descriptions": 0
   },
   "jobspy:98020ae1dc0e5aa2": {
-    "last_success": "2026-12-29T23:44:52.194625+00:00",
+    "last_success": "2026-12-30T17:05:30.657567+00:00",
     "raw": 0,
     "unique": 0,
     "qualified": 0,
@@ -362,7 +403,7 @@
     "full_descriptions": 25
   },
   "jobspy:aa7c94e10072c3ec": {
-    "last_success": "2026-12-29T23:44:45.830690+00:00",
+    "last_success": "2026-12-30T17:05:26.119486+00:00",
     "raw": 0,
     "unique": 0,
     "qualified": 0,
@@ -371,7 +412,7 @@
     "full_descriptions": 0
   },
   "jobspy:b03d99535554bd87": {
-    "last_success": "2026-12-29T23:44:46.623206+00:00",
+    "last_success": "2026-12-30T17:05:26.685785+00:00",
     "raw": 0,
     "unique": 0,
     "qualified": 0,
@@ -389,13 +430,13 @@
     "full_descriptions": 25
   },
   "jobspy:bb581eeebc9fb46c": {
-    "last_success": "2026-12-29T23:44:55.538241+00:00",
-    "raw": 2,
-    "unique": 2,
+    "last_success": "2026-12-30T17:05:33.033277+00:00",
+    "raw": 0,
+    "unique": 0,
     "qualified": 0,
     "review": 0,
-    "rejected": 2,
-    "full_descriptions": 2
+    "rejected": 0,
+    "full_descriptions": 0
   },
   "jobspy:bcd8124a5769b5c4": {
     "last_success": "2026-10-26T20:39:11.835170+00:00",
@@ -425,7 +466,7 @@
     "full_descriptions": 0
   },
   "jobspy:c3aa6e77462b7ed1": {
-    "last_success": "2026-12-29T23:44:53.828359+00:00",
+    "last_success": "2026-12-30T17:05:31.793474+00:00",
     "raw": 0,
     "unique": 0,
     "qualified": 0,
@@ -443,7 +484,7 @@
     "full_descriptions": 0
   },
   "jobspy:c9912c83d071d927": {
-    "last_success": "2026-12-29T23:44:47.451252+00:00",
+    "last_success": "2026-12-30T17:05:27.246308+00:00",
     "raw": 0,
     "unique": 0,
     "qualified": 0,
@@ -470,7 +511,7 @@
     "full_descriptions": 25
   },
   "jobspy:dc5dffc2afda457e": {
-    "last_success": "2026-12-29T23:44:48.241034+00:00",
+    "last_success": "2026-12-30T17:05:27.825244+00:00",
     "raw": 0,
     "unique": 0,
     "qualified": 0,
@@ -479,12 +520,12 @@
     "full_descriptions": 0
   },
   "jobspy:de3fa268e20b281b": {
-    "last_success": "2026-12-29T07:16:23.521285+00:00",
-    "raw": 14,
-    "unique": 14,
+    "last_success": "2026-12-30T17:05:15.410416+00:00",
+    "raw": 8,
+    "unique": 8,
     "qualified": 0,
-    "review": 2,
-    "rejected": 12,
+    "review": 1,
+    "rejected": 7,
     "full_descriptions": 0
   },
   "jobspy:e658e60cbe1030fc": {
@@ -533,13 +574,13 @@
     "full_descriptions": 25
   },
   "jobspy:f49db42f7609e800": {
-    "last_success": "2026-12-28T22:35:17.125038+00:00",
+    "last_success": "2026-12-30T17:05:06.714059+00:00",
     "raw": 25,
     "unique": 25,
     "qualified": 0,
     "review": 0,
     "rejected": 25,
-    "full_descriptions": 1
+    "full_descriptions": 0
   },
   "jobspy:f5643d7891555dcc": {
     "last_success": "2026-10-26T20:36:44.735932+00:00",
@@ -568,12 +609,12 @@
     "full_descriptions": 6
   },
   "posts:76e014795cd87158812b": {
-    "last_success": "2026-12-30T06:41:03.697115+00:00",
-    "unique": 0,
+    "last_success": "2026-12-30T17:05:36.964515+00:00",
+    "unique": 1,
     "qualified": 0,
     "review": 0,
-    "rejected": 0,
-    "full_descriptions": 0
+    "rejected": 1,
+    "full_descriptions": 1
   },
   "posts:abc8e0cf74850e983d3d": {
     "last_success": "2026-10-27T15:25:01.166361+00:00",
@@ -592,12 +633,12 @@
     "full_descriptions": 0
   },
   "posts:b138370346e8a4ffa8fc": {
-    "last_success": "2026-12-27T13:29:46.973833+00:00",
-    "unique": 1,
+    "last_success": "2026-12-30T17:05:37.713245+00:00",
+    "unique": 0,
     "qualified": 0,
     "review": 0,
-    "rejected": 1,
-    "full_descriptions": 1
+    "rejected": 0,
+    "full_descriptions": 0
   },
   "posts:c97d898e572a92200c4e": {
     "last_success": "2026-12-28T11:44:00.233454+00:00",
@@ -616,7 +657,7 @@
     "full_descriptions": 0
   },
   "posts:f9b960d1cddb3042871a": {
-    "last_success": "2026-12-29T23:45:37.540490+00:00",
+    "last_success": "2026-12-30T17:05:35.852119+00:00",
     "unique": 0,
     "qualified": 0,
     "review": 0,
@@ -634,263 +675,6 @@
   "queue:linkedin_details": {
     "version": 1,
     "entries": {
-      "linkedin:3ecdb21a44acd25035709e30": {
-        "job": {
-          "title": "Software Engineer I - Backend | NextGen Engineering",
-          "company": "Careem",
-          "location": "Lahore, Punjab, Pakistan",
-          "url": "https://www.linkedin.com/jobs/view/4455407005",
-          "platform": "Linkedin",
-          "date_posted": "2026-12-27T00:00:00+00:00",
-          "is_remote": null,
-          "description": "",
-          "job_id": "linkedin:3ecdb21a44acd25035709e30",
-          "recruiter_email": "",
-          "is_priority_location": false,
-          "source_id": "li-4455407005",
-          "application_url": "",
-          "aliases": [
-            "f18a8c72b237cc39"
-          ],
-          "source_urls": [
-            "https://www.linkedin.com/jobs/view/4455407005"
-          ],
-          "work_mode": "unknown",
-          "description_status": "missing",
-          "job_level": "",
-          "job_type": "",
-          "kind": "vacancy",
-          "source_title": "",
-          "source_description": "",
-          "posted_at": "2026-12-27T00:00:00+00:00",
-          "expires_at": "",
-          "first_seen_at": "2026-12-30T06:39:02.843101+00:00",
-          "last_seen_at": "2026-12-30T06:39:02.843102+00:00",
-          "date_source": "source",
-          "active_status": "unknown",
-          "candidate_locations": "",
-          "salary_min": null,
-          "salary_max": null,
-          "salary_currency": "",
-          "salary_interval": "",
-          "salary_text": "",
-          "salary_source": "unknown",
-          "query_id": "jobspy:38dac69116d3c76e",
-          "search_track": "pakistan_remote",
-          "evidence_warnings": [],
-          "decision": {}
-        },
-        "queued_at": "2026-12-27T13:29:40.728193+00:00",
-        "updated_at": "2026-12-30T06:41:01.123101+00:00",
-        "status": "pending",
-        "attempts": 1,
-        "last_attempt": "2026-12-30T06:41:01.123101+00:00",
-        "retry_after": "2026-12-30T09:41:01.123101+00:00"
-      },
-      "linkedin:9ec91cfff1ab84334200917f": {
-        "job": {
-          "title": "Frontend Engineer, Ads",
-          "company": "Reddit, Inc.",
-          "location": "San Francisco, CA, USA",
-          "url": "https://www.linkedin.com/jobs/view/4466319321",
-          "platform": "Linkedin",
-          "date_posted": "2026-12-27T00:00:00+00:00",
-          "is_remote": null,
-          "description": "",
-          "job_id": "linkedin:9ec91cfff1ab84334200917f",
-          "recruiter_email": "",
-          "is_priority_location": false,
-          "source_id": "li-4466319321",
-          "application_url": "",
-          "aliases": [
-            "63a809ccb3c05cc7"
-          ],
-          "source_urls": [
-            "https://www.linkedin.com/jobs/view/4466319321"
-          ],
-          "work_mode": "unknown",
-          "description_status": "missing",
-          "job_level": "",
-          "job_type": "",
-          "kind": "vacancy",
-          "source_title": "",
-          "source_description": "",
-          "posted_at": "2026-12-27T00:00:00+00:00",
-          "expires_at": "",
-          "first_seen_at": "2026-12-30T06:39:41.752243+00:00",
-          "last_seen_at": "2026-12-30T06:39:41.752244+00:00",
-          "date_source": "source",
-          "active_status": "unknown",
-          "candidate_locations": "",
-          "salary_min": null,
-          "salary_max": null,
-          "salary_currency": "",
-          "salary_interval": "",
-          "salary_text": "",
-          "salary_source": "unknown",
-          "query_id": "jobspy:9e2c0f814daaa3ea",
-          "search_track": "global_remote",
-          "evidence_warnings": [],
-          "decision": {}
-        },
-        "queued_at": "2026-12-27T13:29:40.728193+00:00",
-        "updated_at": "2026-12-30T06:41:01.123101+00:00",
-        "status": "pending",
-        "attempts": 0
-      },
-      "linkedin:9f8a8e8a358138881454516b": {
-        "job": {
-          "title": "Web Developer -React",
-          "company": "Netrolynx AI",
-          "location": "USA",
-          "url": "https://www.linkedin.com/jobs/view/4504731678",
-          "platform": "Linkedin",
-          "date_posted": "2026-12-27T00:00:00+00:00",
-          "is_remote": null,
-          "description": "",
-          "job_id": "linkedin:9f8a8e8a358138881454516b",
-          "recruiter_email": "",
-          "is_priority_location": false,
-          "source_id": "li-4504731678",
-          "application_url": "",
-          "aliases": [
-            "dcd39dedfbbf6477"
-          ],
-          "source_urls": [
-            "https://www.linkedin.com/jobs/view/4504731678"
-          ],
-          "work_mode": "unknown",
-          "description_status": "missing",
-          "job_level": "",
-          "job_type": "",
-          "kind": "vacancy",
-          "source_title": "",
-          "source_description": "",
-          "posted_at": "2026-12-27T00:00:00+00:00",
-          "expires_at": "",
-          "first_seen_at": "2026-12-27T13:28:22.982139+00:00",
-          "last_seen_at": "2026-12-27T13:28:22.982140+00:00",
-          "date_source": "source",
-          "active_status": "unknown",
-          "candidate_locations": "",
-          "salary_min": null,
-          "salary_max": null,
-          "salary_currency": "",
-          "salary_interval": "",
-          "salary_text": "",
-          "salary_source": "unknown",
-          "query_id": "jobspy:1e542372a7182cd4",
-          "search_track": "global_remote",
-          "evidence_warnings": [],
-          "decision": {}
-        },
-        "queued_at": "2026-12-27T13:29:40.728193+00:00",
-        "updated_at": "2026-12-27T13:29:40.728193+00:00",
-        "status": "pending",
-        "attempts": 0
-      },
-      "linkedin:b17fc95ebc4b937271861caa": {
-        "job": {
-          "title": "Full Stack Engineer",
-          "company": "HiredBuddy",
-          "location": "USA",
-          "url": "https://www.linkedin.com/jobs/view/4505510591",
-          "platform": "Linkedin",
-          "date_posted": "2026-12-27T00:00:00+00:00",
-          "is_remote": null,
-          "description": "",
-          "job_id": "linkedin:b17fc95ebc4b937271861caa",
-          "recruiter_email": "",
-          "is_priority_location": false,
-          "source_id": "li-4505510591",
-          "application_url": "",
-          "aliases": [
-            "f334e5ebbd969206"
-          ],
-          "source_urls": [
-            "https://www.linkedin.com/jobs/view/4505510591"
-          ],
-          "work_mode": "unknown",
-          "description_status": "missing",
-          "job_level": "",
-          "job_type": "",
-          "kind": "vacancy",
-          "source_title": "",
-          "source_description": "",
-          "posted_at": "2026-12-27T00:00:00+00:00",
-          "expires_at": "",
-          "first_seen_at": "2026-12-28T01:17:01.663470+00:00",
-          "last_seen_at": "2026-12-28T01:17:01.663472+00:00",
-          "date_source": "source",
-          "active_status": "unknown",
-          "candidate_locations": "",
-          "salary_min": null,
-          "salary_max": null,
-          "salary_currency": "",
-          "salary_interval": "",
-          "salary_text": "",
-          "salary_source": "unknown",
-          "query_id": "jobspy:456ba2f89bffd6b7",
-          "search_track": "global_remote",
-          "evidence_warnings": [],
-          "decision": {}
-        },
-        "queued_at": "2026-12-27T13:29:40.728193+00:00",
-        "updated_at": "2026-12-28T01:17:49.199570+00:00",
-        "status": "pending",
-        "attempts": 0
-      },
-      "linkedin:eeed587fd9f3e17285b6c34d": {
-        "job": {
-          "title": "AI Software Engineer (Remote)",
-          "company": "M3 USA",
-          "location": "Fort Washington, PA, USA",
-          "url": "https://www.linkedin.com/jobs/view/4473955471",
-          "platform": "Linkedin",
-          "date_posted": "2026-12-27T00:00:00+00:00",
-          "is_remote": true,
-          "description": "",
-          "job_id": "linkedin:eeed587fd9f3e17285b6c34d",
-          "recruiter_email": "",
-          "is_priority_location": false,
-          "source_id": "li-4473955471",
-          "application_url": "",
-          "aliases": [
-            "20b088e22dab0e33"
-          ],
-          "source_urls": [
-            "https://www.linkedin.com/jobs/view/4473955471"
-          ],
-          "work_mode": "remote",
-          "description_status": "missing",
-          "job_level": "",
-          "job_type": "",
-          "kind": "vacancy",
-          "source_title": "",
-          "source_description": "",
-          "posted_at": "2026-12-27T00:00:00+00:00",
-          "expires_at": "",
-          "first_seen_at": "2026-12-30T06:39:54.898026+00:00",
-          "last_seen_at": "2026-12-30T06:39:54.898028+00:00",
-          "date_source": "source",
-          "active_status": "unknown",
-          "candidate_locations": "",
-          "salary_min": null,
-          "salary_max": null,
-          "salary_currency": "",
-          "salary_interval": "",
-          "salary_text": "",
-          "salary_source": "unknown",
-          "query_id": "jobspy:f600aeee834183b4",
-          "search_track": "global_remote",
-          "evidence_warnings": [],
-          "decision": {}
-        },
-        "queued_at": "2026-12-27T13:29:40.728193+00:00",
-        "updated_at": "2026-12-30T06:41:01.123101+00:00",
-        "status": "pending",
-        "attempts": 0
-      },
       "linkedin:023fee823945afb0c1113835": {
         "job": {
           "title": "Frontend Engineer",
@@ -938,9 +722,11 @@
           "decision": {}
         },
         "queued_at": "2026-12-27T19:53:13.507897+00:00",
-        "updated_at": "2026-12-29T17:20:33.627327+00:00",
+        "updated_at": "2026-12-30T17:05:34.840993+00:00",
         "status": "pending",
-        "attempts": 0
+        "attempts": 1,
+        "last_attempt": "2026-12-30T17:05:34.840993+00:00",
+        "retry_after": "2026-12-30T20:05:34.840993+00:00"
       },
       "linkedin:046bbd877ca0d2c6897bb0e3": {
         "job": {
@@ -972,8 +758,8 @@
           "source_description": "",
           "posted_at": "2026-12-27T00:00:00+00:00",
           "expires_at": "",
-          "first_seen_at": "2026-12-30T06:39:16.978413+00:00",
-          "last_seen_at": "2026-12-30T06:39:16.978414+00:00",
+          "first_seen_at": "2026-12-30T17:05:06.713622+00:00",
+          "last_seen_at": "2026-12-30T17:05:06.713623+00:00",
           "date_source": "source",
           "active_status": "unknown",
           "candidate_locations": "",
@@ -989,7 +775,7 @@
           "decision": {}
         },
         "queued_at": "2026-12-27T19:53:13.507897+00:00",
-        "updated_at": "2026-12-30T06:41:01.123101+00:00",
+        "updated_at": "2026-12-30T17:05:34.840993+00:00",
         "status": "pending",
         "attempts": 0
       },
@@ -1125,8 +911,8 @@
           "source_description": "",
           "posted_at": "2026-12-24T00:00:00+00:00",
           "expires_at": "",
-          "first_seen_at": "2026-12-30T06:39:02.843179+00:00",
-          "last_seen_at": "2026-12-30T06:39:02.843180+00:00",
+          "first_seen_at": "2026-12-30T17:04:52.783086+00:00",
+          "last_seen_at": "2026-12-30T17:04:52.783087+00:00",
           "date_source": "source",
           "active_status": "unknown",
           "candidate_locations": "",
@@ -1142,7 +928,7 @@
           "decision": {}
         },
         "queued_at": "2026-12-27T19:53:13.507897+00:00",
-        "updated_at": "2026-12-30T06:41:01.123101+00:00",
+        "updated_at": "2026-12-30T17:05:34.840993+00:00",
         "status": "pending",
         "attempts": 0
       },
@@ -1867,7 +1653,7 @@
           "location": "USA",
           "url": "https://www.linkedin.com/jobs/view/4503489912",
           "platform": "Linkedin",
-          "date_posted": "2026-12-29T00:00:00+00:00",
+          "date_posted": "2026-12-30T00:00:00+00:00",
           "is_remote": null,
           "description": "",
           "job_id": "linkedin:ce88383f04f03e36e1f3378b",
@@ -1888,10 +1674,10 @@
           "kind": "vacancy",
           "source_title": "",
           "source_description": "",
-          "posted_at": "2026-12-29T00:00:00+00:00",
+          "posted_at": "2026-12-30T00:00:00+00:00",
           "expires_at": "",
-          "first_seen_at": "2026-12-30T06:39:23.960270+00:00",
-          "last_seen_at": "2026-12-30T06:39:23.960282+00:00",
+          "first_seen_at": "2026-12-30T17:05:14.659240+00:00",
+          "last_seen_at": "2026-12-30T17:05:14.659252+00:00",
           "date_source": "source",
           "active_status": "unknown",
           "candidate_locations": "",
@@ -1907,7 +1693,7 @@
           "decision": {}
         },
         "queued_at": "2026-12-27T19:53:13.507897+00:00",
-        "updated_at": "2026-12-30T06:41:01.123101+00:00",
+        "updated_at": "2026-12-30T17:05:34.840993+00:00",
         "status": "pending",
         "attempts": 0
       },
@@ -2298,8 +2084,8 @@
           "source_description": "",
           "posted_at": "2026-12-28T00:00:00+00:00",
           "expires_at": "",
-          "first_seen_at": "2026-12-30T06:39:02.843033+00:00",
-          "last_seen_at": "2026-12-30T06:39:02.843034+00:00",
+          "first_seen_at": "2026-12-30T17:04:52.782947+00:00",
+          "last_seen_at": "2026-12-30T17:04:52.782948+00:00",
           "date_source": "source",
           "active_status": "unknown",
           "candidate_locations": "",
@@ -2315,7 +2101,7 @@
           "decision": {}
         },
         "queued_at": "2026-12-28T11:43:35.810715+00:00",
-        "updated_at": "2026-12-30T06:41:01.123101+00:00",
+        "updated_at": "2026-12-30T17:05:34.840993+00:00",
         "status": "pending",
         "attempts": 0
       },
@@ -3063,8 +2849,8 @@
           "source_description": "",
           "posted_at": "2026-12-25T00:00:00+00:00",
           "expires_at": "",
-          "first_seen_at": "2026-12-30T06:39:23.960670+00:00",
-          "last_seen_at": "2026-12-30T06:39:23.960672+00:00",
+          "first_seen_at": "2026-12-30T17:05:14.659638+00:00",
+          "last_seen_at": "2026-12-30T17:05:14.659639+00:00",
           "date_source": "source",
           "active_status": "unknown",
           "candidate_locations": "",
@@ -3080,7 +2866,7 @@
           "decision": {}
         },
         "queued_at": "2026-12-28T22:36:33.840130+00:00",
-        "updated_at": "2026-12-30T06:41:01.123101+00:00",
+        "updated_at": "2026-12-30T17:05:34.840993+00:00",
         "status": "pending",
         "attempts": 0
       },
@@ -3828,8 +3614,8 @@
           "source_description": "",
           "posted_at": "2026-12-27T00:00:00+00:00",
           "expires_at": "",
-          "first_seen_at": "2026-12-30T06:39:16.978453+00:00",
-          "last_seen_at": "2026-12-30T06:39:16.978454+00:00",
+          "first_seen_at": "2026-12-30T17:05:06.713667+00:00",
+          "last_seen_at": "2026-12-30T17:05:06.713669+00:00",
           "date_source": "source",
           "active_status": "unknown",
           "candidate_locations": "",
@@ -3845,7 +3631,7 @@
           "decision": {}
         },
         "queued_at": "2026-12-28T22:36:33.840130+00:00",
-        "updated_at": "2026-12-30T06:41:01.123101+00:00",
+        "updated_at": "2026-12-30T17:05:34.840993+00:00",
         "status": "pending",
         "attempts": 0
       },
@@ -3981,8 +3767,8 @@
           "source_description": "",
           "posted_at": "2026-12-25T00:00:00+00:00",
           "expires_at": "",
-          "first_seen_at": "2026-12-30T06:38:52.024634+00:00",
-          "last_seen_at": "2026-12-30T06:38:52.024636+00:00",
+          "first_seen_at": "2026-12-30T17:04:39.844639+00:00",
+          "last_seen_at": "2026-12-30T17:04:39.844640+00:00",
           "date_source": "source",
           "active_status": "unknown",
           "candidate_locations": "",
@@ -3998,7 +3784,7 @@
           "decision": {}
         },
         "queued_at": "2026-12-29T07:18:08.909668+00:00",
-        "updated_at": "2026-12-30T06:41:01.123101+00:00",
+        "updated_at": "2026-12-30T17:05:34.840993+00:00",
         "status": "pending",
         "attempts": 0
       },
@@ -4389,8 +4175,8 @@
           "source_description": "",
           "posted_at": "2026-12-29T00:00:00+00:00",
           "expires_at": "",
-          "first_seen_at": "2026-12-30T06:38:52.024396+00:00",
-          "last_seen_at": "2026-12-30T06:38:52.024398+00:00",
+          "first_seen_at": "2026-12-30T17:04:39.844394+00:00",
+          "last_seen_at": "2026-12-30T17:04:39.844395+00:00",
           "date_source": "source",
           "active_status": "unknown",
           "candidate_locations": "",
@@ -4406,7 +4192,7 @@
           "decision": {}
         },
         "queued_at": "2026-12-29T17:20:33.627327+00:00",
-        "updated_at": "2026-12-30T06:41:01.123101+00:00",
+        "updated_at": "2026-12-30T17:05:34.840993+00:00",
         "status": "pending",
         "attempts": 0
       },
@@ -4440,8 +4226,8 @@
           "source_description": "",
           "posted_at": "2026-12-29T00:00:00+00:00",
           "expires_at": "",
-          "first_seen_at": "2026-12-30T06:39:02.842873+00:00",
-          "last_seen_at": "2026-12-30T06:39:02.842874+00:00",
+          "first_seen_at": "2026-12-30T17:04:52.782802+00:00",
+          "last_seen_at": "2026-12-30T17:04:52.782803+00:00",
           "date_source": "source",
           "active_status": "unknown",
           "candidate_locations": "",
@@ -4457,7 +4243,7 @@
           "decision": {}
         },
         "queued_at": "2026-12-29T17:20:33.627327+00:00",
-        "updated_at": "2026-12-30T06:41:01.123101+00:00",
+        "updated_at": "2026-12-30T17:05:34.840993+00:00",
         "status": "pending",
         "attempts": 0
       },
@@ -4593,8 +4379,8 @@
           "source_description": "",
           "posted_at": "2026-12-26T00:00:00+00:00",
           "expires_at": "",
-          "first_seen_at": "2026-12-30T06:39:16.978610+00:00",
-          "last_seen_at": "2026-12-30T06:39:16.978611+00:00",
+          "first_seen_at": "2026-12-30T17:05:06.713809+00:00",
+          "last_seen_at": "2026-12-30T17:05:06.713810+00:00",
           "date_source": "source",
           "active_status": "unknown",
           "candidate_locations": "",
@@ -4610,7 +4396,7 @@
           "decision": {}
         },
         "queued_at": "2026-12-29T17:20:33.627327+00:00",
-        "updated_at": "2026-12-30T06:41:01.123101+00:00",
+        "updated_at": "2026-12-30T17:05:34.840993+00:00",
         "status": "pending",
         "attempts": 0
       },
@@ -4899,8 +4685,8 @@
           "source_description": "",
           "posted_at": "2026-12-29T00:00:00+00:00",
           "expires_at": "",
-          "first_seen_at": "2026-12-30T06:39:02.842833+00:00",
-          "last_seen_at": "2026-12-30T06:39:02.842835+00:00",
+          "first_seen_at": "2026-12-30T17:04:52.782769+00:00",
+          "last_seen_at": "2026-12-30T17:04:52.782770+00:00",
           "date_source": "source",
           "active_status": "unknown",
           "candidate_locations": "",
@@ -4916,7 +4702,7 @@
           "decision": {}
         },
         "queued_at": "2026-12-29T17:20:33.627327+00:00",
-        "updated_at": "2026-12-30T06:41:01.123101+00:00",
+        "updated_at": "2026-12-30T17:05:34.840993+00:00",
         "status": "pending",
         "attempts": 0
       },
@@ -5001,8 +4787,8 @@
           "source_description": "",
           "posted_at": "2026-12-26T00:00:00+00:00",
           "expires_at": "",
-          "first_seen_at": "2026-12-30T06:39:23.960607+00:00",
-          "last_seen_at": "2026-12-30T06:39:23.960609+00:00",
+          "first_seen_at": "2026-12-30T17:05:14.659575+00:00",
+          "last_seen_at": "2026-12-30T17:05:14.659576+00:00",
           "date_source": "source",
           "active_status": "unknown",
           "candidate_locations": "",
@@ -5018,7 +4804,7 @@
           "decision": {}
         },
         "queued_at": "2026-12-29T23:45:29.770470+00:00",
-        "updated_at": "2026-12-30T06:41:01.123101+00:00",
+        "updated_at": "2026-12-30T17:05:34.840993+00:00",
         "status": "pending",
         "attempts": 0
       },
@@ -5103,8 +4889,8 @@
           "source_description": "",
           "posted_at": "2026-12-26T00:00:00+00:00",
           "expires_at": "",
-          "first_seen_at": "2026-12-30T06:38:52.024555+00:00",
-          "last_seen_at": "2026-12-30T06:38:52.024556+00:00",
+          "first_seen_at": "2026-12-30T17:04:39.844537+00:00",
+          "last_seen_at": "2026-12-30T17:04:39.844539+00:00",
           "date_source": "source",
           "active_status": "unknown",
           "candidate_locations": "",
@@ -5120,7 +4906,7 @@
           "decision": {}
         },
         "queued_at": "2026-12-29T23:45:29.770470+00:00",
-        "updated_at": "2026-12-30T06:41:01.123101+00:00",
+        "updated_at": "2026-12-30T17:05:34.840993+00:00",
         "status": "pending",
         "attempts": 0
       },
@@ -5154,8 +4940,8 @@
           "source_description": "",
           "posted_at": "2026-12-26T00:00:00+00:00",
           "expires_at": "",
-          "first_seen_at": "2026-12-30T06:39:23.960569+00:00",
-          "last_seen_at": "2026-12-30T06:39:23.960571+00:00",
+          "first_seen_at": "2026-12-30T17:05:14.659538+00:00",
+          "last_seen_at": "2026-12-30T17:05:14.659539+00:00",
           "date_source": "source",
           "active_status": "unknown",
           "candidate_locations": "",
@@ -5171,7 +4957,7 @@
           "decision": {}
         },
         "queued_at": "2026-12-29T23:45:29.770470+00:00",
-        "updated_at": "2026-12-30T06:41:01.123101+00:00",
+        "updated_at": "2026-12-30T17:05:34.840993+00:00",
         "status": "pending",
         "attempts": 0
       },
@@ -5409,8 +5195,8 @@
           "source_description": "",
           "posted_at": "2026-12-29T00:00:00+00:00",
           "expires_at": "",
-          "first_seen_at": "2026-12-30T06:39:16.978321+00:00",
-          "last_seen_at": "2026-12-30T06:39:16.978322+00:00",
+          "first_seen_at": "2026-12-30T17:05:06.713315+00:00",
+          "last_seen_at": "2026-12-30T17:05:06.713317+00:00",
           "date_source": "source",
           "active_status": "unknown",
           "candidate_locations": "",
@@ -5426,7 +5212,7 @@
           "decision": {}
         },
         "queued_at": "2026-12-29T23:45:29.770470+00:00",
-        "updated_at": "2026-12-30T06:41:01.123101+00:00",
+        "updated_at": "2026-12-30T17:05:34.840993+00:00",
         "status": "pending",
         "attempts": 0
       },
@@ -5460,8 +5246,8 @@
           "source_description": "",
           "posted_at": "2026-12-29T00:00:00+00:00",
           "expires_at": "",
-          "first_seen_at": "2026-12-30T06:39:59.838742+00:00",
-          "last_seen_at": "2026-12-30T06:39:59.838744+00:00",
+          "first_seen_at": "2026-12-30T17:05:16.693092+00:00",
+          "last_seen_at": "2026-12-30T17:05:16.693094+00:00",
           "date_source": "source",
           "active_status": "unknown",
           "candidate_locations": "",
@@ -5477,7 +5263,7 @@
           "decision": {}
         },
         "queued_at": "2026-12-29T23:45:29.770470+00:00",
-        "updated_at": "2026-12-30T06:41:01.123101+00:00",
+        "updated_at": "2026-12-30T17:05:34.840993+00:00",
         "status": "pending",
         "attempts": 0
       },
@@ -5613,8 +5399,8 @@
           "source_description": "",
           "posted_at": "2026-12-26T00:00:00+00:00",
           "expires_at": "",
-          "first_seen_at": "2026-12-30T06:39:16.978523+00:00",
-          "last_seen_at": "2026-12-30T06:39:16.978524+00:00",
+          "first_seen_at": "2026-12-30T17:05:06.713739+00:00",
+          "last_seen_at": "2026-12-30T17:05:06.713740+00:00",
           "date_source": "source",
           "active_status": "unknown",
           "candidate_locations": "",
@@ -5630,7 +5416,7 @@
           "decision": {}
         },
         "queued_at": "2026-12-30T06:41:01.123101+00:00",
-        "updated_at": "2026-12-30T06:41:01.123101+00:00",
+        "updated_at": "2026-12-30T17:05:34.840993+00:00",
         "status": "pending",
         "attempts": 0
       },
@@ -5817,8 +5603,8 @@
           "source_description": "",
           "posted_at": "2026-12-26T00:00:00+00:00",
           "expires_at": "",
-          "first_seen_at": "2026-12-30T06:38:52.024594+00:00",
-          "last_seen_at": "2026-12-30T06:38:52.024595+00:00",
+          "first_seen_at": "2026-12-30T17:04:39.844575+00:00",
+          "last_seen_at": "2026-12-30T17:04:39.844594+00:00",
           "date_source": "source",
           "active_status": "unknown",
           "candidate_locations": "",
@@ -5834,7 +5620,7 @@
           "decision": {}
         },
         "queued_at": "2026-12-30T06:41:01.123101+00:00",
-        "updated_at": "2026-12-30T06:41:01.123101+00:00",
+        "updated_at": "2026-12-30T17:05:34.840993+00:00",
         "status": "pending",
         "attempts": 0
       },
@@ -5919,8 +5705,8 @@
           "source_description": "",
           "posted_at": "2026-12-29T00:00:00+00:00",
           "expires_at": "",
-          "first_seen_at": "2026-12-30T06:38:52.024441+00:00",
-          "last_seen_at": "2026-12-30T06:38:52.024442+00:00",
+          "first_seen_at": "2026-12-30T17:04:39.844430+00:00",
+          "last_seen_at": "2026-12-30T17:04:39.844431+00:00",
           "date_source": "source",
           "active_status": "unknown",
           "candidate_locations": "",
@@ -5936,7 +5722,7 @@
           "decision": {}
         },
         "queued_at": "2026-12-30T06:41:01.123101+00:00",
-        "updated_at": "2026-12-30T06:41:01.123101+00:00",
+        "updated_at": "2026-12-30T17:05:34.840993+00:00",
         "status": "pending",
         "attempts": 0
       },
@@ -5970,8 +5756,8 @@
           "source_description": "",
           "posted_at": "2026-12-30T00:00:00+00:00",
           "expires_at": "",
-          "first_seen_at": "2026-12-30T06:39:16.978043+00:00",
-          "last_seen_at": "2026-12-30T06:39:16.978057+00:00",
+          "first_seen_at": "2026-12-30T17:05:06.713020+00:00",
+          "last_seen_at": "2026-12-30T17:05:06.713021+00:00",
           "date_source": "source",
           "active_status": "unknown",
           "candidate_locations": "",
@@ -5987,7 +5773,7 @@
           "decision": {}
         },
         "queued_at": "2026-12-30T06:41:01.123101+00:00",
-        "updated_at": "2026-12-30T06:41:01.123101+00:00",
+        "updated_at": "2026-12-30T17:05:34.840993+00:00",
         "status": "pending",
         "attempts": 0
       },
@@ -6092,13 +5878,319 @@
         "updated_at": "2026-12-30T06:41:01.123101+00:00",
         "status": "pending",
         "attempts": 0
+      },
+      "linkedin:3ecdb21a44acd25035709e30": {
+        "job": {
+          "title": "Software Engineer I - Backend | NextGen Engineering",
+          "company": "Careem",
+          "location": "Lahore, Punjab, Pakistan",
+          "url": "https://www.linkedin.com/jobs/view/4455407005",
+          "platform": "Linkedin",
+          "date_posted": "2026-12-27T00:00:00+00:00",
+          "is_remote": null,
+          "description": "",
+          "job_id": "linkedin:3ecdb21a44acd25035709e30",
+          "recruiter_email": "",
+          "is_priority_location": false,
+          "source_id": "li-4455407005",
+          "application_url": "",
+          "aliases": [
+            "f18a8c72b237cc39"
+          ],
+          "source_urls": [
+            "https://www.linkedin.com/jobs/view/4455407005"
+          ],
+          "work_mode": "unknown",
+          "description_status": "missing",
+          "job_level": "",
+          "job_type": "",
+          "kind": "vacancy",
+          "source_title": "",
+          "source_description": "",
+          "posted_at": "2026-12-27T00:00:00+00:00",
+          "expires_at": "",
+          "first_seen_at": "2026-12-30T17:04:52.783011+00:00",
+          "last_seen_at": "2026-12-30T17:04:52.783012+00:00",
+          "date_source": "source",
+          "active_status": "unknown",
+          "candidate_locations": "",
+          "salary_min": null,
+          "salary_max": null,
+          "salary_currency": "",
+          "salary_interval": "",
+          "salary_text": "",
+          "salary_source": "unknown",
+          "query_id": "jobspy:38dac69116d3c76e",
+          "search_track": "pakistan_remote",
+          "evidence_warnings": [],
+          "decision": {}
+        },
+        "queued_at": "2026-12-30T17:05:34.840993+00:00",
+        "updated_at": "2026-12-30T17:05:34.840993+00:00",
+        "status": "pending",
+        "attempts": 0
+      },
+      "linkedin:6996d5ce90f97857e5e460f4": {
+        "job": {
+          "title": "Software Engineer",
+          "company": "Evolent",
+          "location": "USA",
+          "url": "https://www.linkedin.com/jobs/view/4454136762",
+          "platform": "Linkedin",
+          "date_posted": "2026-12-30T00:00:00+00:00",
+          "is_remote": null,
+          "description": "",
+          "job_id": "linkedin:6996d5ce90f97857e5e460f4",
+          "recruiter_email": "",
+          "is_priority_location": false,
+          "source_id": "li-4454136762",
+          "application_url": "",
+          "aliases": [
+            "70b82175a7b64d93"
+          ],
+          "source_urls": [
+            "https://www.linkedin.com/jobs/view/4454136762"
+          ],
+          "work_mode": "unknown",
+          "description_status": "missing",
+          "job_level": "",
+          "job_type": "",
+          "kind": "vacancy",
+          "source_title": "",
+          "source_description": "",
+          "posted_at": "2026-12-30T00:00:00+00:00",
+          "expires_at": "",
+          "first_seen_at": "2026-12-30T17:04:39.844343+00:00",
+          "last_seen_at": "2026-12-30T17:04:39.844345+00:00",
+          "date_source": "source",
+          "active_status": "unknown",
+          "candidate_locations": "",
+          "salary_min": null,
+          "salary_max": null,
+          "salary_currency": "",
+          "salary_interval": "",
+          "salary_text": "",
+          "salary_source": "unknown",
+          "query_id": "jobspy:932247cea50b10a7",
+          "search_track": "global_remote",
+          "evidence_warnings": [],
+          "decision": {}
+        },
+        "queued_at": "2026-12-30T17:05:34.840993+00:00",
+        "updated_at": "2026-12-30T17:05:34.840993+00:00",
+        "status": "pending",
+        "attempts": 0
+      },
+      "linkedin:8f7aebf831c53bb3196372e9": {
+        "job": {
+          "title": "Software Consultant - Fullstack (Java + React) - Morning Shift",
+          "company": "10Pearls",
+          "location": "Karāchi, Sindh, Pakistan",
+          "url": "https://www.linkedin.com/jobs/view/4507503010",
+          "platform": "Linkedin",
+          "date_posted": "2026-12-30T00:00:00+00:00",
+          "is_remote": null,
+          "description": "",
+          "job_id": "linkedin:8f7aebf831c53bb3196372e9",
+          "recruiter_email": "",
+          "is_priority_location": false,
+          "source_id": "li-4507503010",
+          "application_url": "",
+          "aliases": [
+            "fd2d1304f7b424fc"
+          ],
+          "source_urls": [
+            "https://www.linkedin.com/jobs/view/4507503010"
+          ],
+          "work_mode": "unknown",
+          "description_status": "missing",
+          "job_level": "",
+          "job_type": "",
+          "kind": "vacancy",
+          "source_title": "",
+          "source_description": "",
+          "posted_at": "2026-12-30T00:00:00+00:00",
+          "expires_at": "",
+          "first_seen_at": "2026-12-30T17:05:15.410065+00:00",
+          "last_seen_at": "2026-12-30T17:05:15.410067+00:00",
+          "date_source": "source",
+          "active_status": "unknown",
+          "candidate_locations": "",
+          "salary_min": null,
+          "salary_max": null,
+          "salary_currency": "",
+          "salary_interval": "",
+          "salary_text": "",
+          "salary_source": "unknown",
+          "query_id": "jobspy:de3fa268e20b281b",
+          "search_track": "karachi_local",
+          "evidence_warnings": [],
+          "decision": {}
+        },
+        "queued_at": "2026-12-30T17:05:34.840993+00:00",
+        "updated_at": "2026-12-30T17:05:34.840993+00:00",
+        "status": "pending",
+        "attempts": 0
+      },
+      "linkedin:ca5f0abc214cb84b81d75292": {
+        "job": {
+          "title": "C# Engineer",
+          "company": "SME Careers",
+          "location": "Pakistan",
+          "url": "https://www.linkedin.com/jobs/view/4473065499",
+          "platform": "Linkedin",
+          "date_posted": "2026-12-30T00:00:00+00:00",
+          "is_remote": null,
+          "description": "",
+          "job_id": "linkedin:ca5f0abc214cb84b81d75292",
+          "recruiter_email": "",
+          "is_priority_location": false,
+          "source_id": "li-4473065499",
+          "application_url": "",
+          "aliases": [
+            "8f796af07b07781c"
+          ],
+          "source_urls": [
+            "https://www.linkedin.com/jobs/view/4473065499"
+          ],
+          "work_mode": "unknown",
+          "description_status": "missing",
+          "job_level": "",
+          "job_type": "",
+          "kind": "vacancy",
+          "source_title": "",
+          "source_description": "",
+          "posted_at": "2026-12-30T00:00:00+00:00",
+          "expires_at": "",
+          "first_seen_at": "2026-12-30T17:04:52.782560+00:00",
+          "last_seen_at": "2026-12-30T17:04:52.782562+00:00",
+          "date_source": "source",
+          "active_status": "unknown",
+          "candidate_locations": "",
+          "salary_min": null,
+          "salary_max": null,
+          "salary_currency": "",
+          "salary_interval": "",
+          "salary_text": "",
+          "salary_source": "unknown",
+          "query_id": "jobspy:38dac69116d3c76e",
+          "search_track": "pakistan_remote",
+          "evidence_warnings": [],
+          "decision": {}
+        },
+        "queued_at": "2026-12-30T17:05:34.840993+00:00",
+        "updated_at": "2026-12-30T17:05:34.840993+00:00",
+        "status": "pending",
+        "attempts": 0
+      },
+      "linkedin:e718ff1c75867fd84ce8719f": {
+        "job": {
+          "title": "Full-Stack Software Engineer (AI Research) - Taraki Technologies",
+          "company": "Taraki",
+          "location": "Lahore, Punjab, Pakistan",
+          "url": "https://www.linkedin.com/jobs/view/4506502609",
+          "platform": "Linkedin",
+          "date_posted": "2026-12-30T00:00:00+00:00",
+          "is_remote": null,
+          "description": "",
+          "job_id": "linkedin:e718ff1c75867fd84ce8719f",
+          "recruiter_email": "",
+          "is_priority_location": false,
+          "source_id": "li-4506502609",
+          "application_url": "",
+          "aliases": [
+            "0e16d6ada918f0e2"
+          ],
+          "source_urls": [
+            "https://www.linkedin.com/jobs/view/4506502609"
+          ],
+          "work_mode": "unknown",
+          "description_status": "missing",
+          "job_level": "",
+          "job_type": "",
+          "kind": "vacancy",
+          "source_title": "",
+          "source_description": "",
+          "posted_at": "2026-12-30T00:00:00+00:00",
+          "expires_at": "",
+          "first_seen_at": "2026-12-30T17:05:16.692913+00:00",
+          "last_seen_at": "2026-12-30T17:05:16.692925+00:00",
+          "date_source": "source",
+          "active_status": "unknown",
+          "candidate_locations": "",
+          "salary_min": null,
+          "salary_max": null,
+          "salary_currency": "",
+          "salary_interval": "",
+          "salary_text": "",
+          "salary_source": "unknown",
+          "query_id": "jobspy:41e87a037c362f54",
+          "search_track": "pakistan_remote",
+          "evidence_warnings": [],
+          "decision": {}
+        },
+        "queued_at": "2026-12-30T17:05:34.840993+00:00",
+        "updated_at": "2026-12-30T17:05:34.840993+00:00",
+        "status": "pending",
+        "attempts": 0
+      },
+      "linkedin:fbcfe3500bb9da3dccf7e103": {
+        "job": {
+          "title": "Software Engineer",
+          "company": "Skydance",
+          "location": "New York, NY, USA",
+          "url": "https://www.linkedin.com/jobs/view/4410599079",
+          "platform": "Linkedin",
+          "date_posted": "2026-12-30T00:00:00+00:00",
+          "is_remote": null,
+          "description": "",
+          "job_id": "linkedin:fbcfe3500bb9da3dccf7e103",
+          "recruiter_email": "",
+          "is_priority_location": false,
+          "source_id": "li-4410599079",
+          "application_url": "",
+          "aliases": [
+            "bfacf1beee3469e8"
+          ],
+          "source_urls": [
+            "https://www.linkedin.com/jobs/view/4410599079"
+          ],
+          "work_mode": "unknown",
+          "description_status": "missing",
+          "job_level": "",
+          "job_type": "",
+          "kind": "vacancy",
+          "source_title": "",
+          "source_description": "",
+          "posted_at": "2026-12-30T00:00:00+00:00",
+          "expires_at": "",
+          "first_seen_at": "2026-12-30T17:04:39.844189+00:00",
+          "last_seen_at": "2026-12-30T17:04:39.844204+00:00",
+          "date_source": "source",
+          "active_status": "unknown",
+          "candidate_locations": "",
+          "salary_min": null,
+          "salary_max": null,
+          "salary_currency": "",
+          "salary_interval": "",
+          "salary_text": "",
+          "salary_source": "unknown",
+          "query_id": "jobspy:932247cea50b10a7",
+          "search_track": "global_remote",
+          "evidence_warnings": [],
+          "decision": {}
+        },
+        "queued_at": "2026-12-30T17:05:34.840993+00:00",
+        "updated_at": "2026-12-30T17:05:34.840993+00:00",
+        "status": "pending",
+        "attempts": 0
       }
     },
-    "updated_at": "2026-12-30T06:41:01.123101+00:00"
+    "updated_at": "2026-12-30T17:05:34.840993+00:00"
   },
   "rotation:posts": {
-    "offset": 3,
-    "updated_at": "2026-12-30T06:41:05.497773+00:00"
+    "offset": 4,
+    "updated_at": "2026-12-30T17:05:43.596328+00:00"
   },
   "rozee:363d786037541af2cc10": {
     "last_success": "2026-12-29T17:20:37.958530+00:00",
