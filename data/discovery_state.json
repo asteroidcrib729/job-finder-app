@@ -2,10 +2,10 @@
   "adaptive:linkedin_details": {
     "request_limit": 4,
     "delay_seconds": 10,
-    "updated_at": "2027-01-02T06:34:06.748730+00:00"
+    "updated_at": "2027-01-02T16:20:35.384847+00:00"
   },
   "attempt:linkedin_details": {
-    "last_attempt": "2027-01-02T06:34:06.748730+00:00",
+    "last_attempt": "2027-01-02T16:20:35.384847+00:00",
     "reason": "blocked"
   },
   "attempt:posts:duckduckgo": {
@@ -18,19 +18,19 @@
   },
   "cache:linkedin": {
     "entries": {},
-    "updated_at": "2027-01-02T06:34:06.748730+00:00"
+    "updated_at": "2027-01-02T16:20:35.384847+00:00"
   },
   "cache:posts": {
     "entries": {},
-    "updated_at": "2027-01-02T06:35:05.130313+00:00"
+    "updated_at": "2027-01-02T16:20:45.541794+00:00"
   },
   "cache:rozee": {
     "entries": {},
-    "updated_at": "2027-01-02T06:34:06.936395+00:00"
+    "updated_at": "2027-01-02T16:20:35.497367+00:00"
   },
   "feed:remotive": {
-    "last_attempt": "2027-01-02T06:35:06.439990+00:00",
-    "last_success": "2027-01-02T06:35:06.439990+00:00",
+    "last_attempt": "2027-01-02T16:20:49.228740+00:00",
+    "last_success": "2027-01-02T16:20:49.228740+00:00",
     "unique": 0,
     "qualified": 0,
     "review": 0,
@@ -38,8 +38,8 @@
     "full_descriptions": 0
   },
   "feed:wwr": {
-    "last_attempt": "2027-01-02T06:35:06.562245+00:00",
-    "last_success": "2027-01-02T06:35:06.562245+00:00",
+    "last_attempt": "2027-01-02T16:20:49.412336+00:00",
+    "last_success": "2027-01-02T16:20:49.412336+00:00",
     "unique": 0,
     "qualified": 0,
     "review": 0,
@@ -92,13 +92,13 @@
     "full_descriptions": 0
   },
   "jobspy:2ba684532f92b59e": {
-    "last_success": "2027-01-02T06:34:06.748708+00:00",
-    "raw": 2,
-    "unique": 2,
+    "last_success": "2027-01-02T16:20:35.384797+00:00",
+    "raw": 1,
+    "unique": 1,
     "qualified": 0,
-    "review": 1,
+    "review": 0,
     "rejected": 1,
-    "full_descriptions": 2
+    "full_descriptions": 1
   },
   "jobspy:2e43096f1b960dff": {
     "last_success": "2026-10-26T20:35:17.257536+00:00",
@@ -245,13 +245,13 @@
     "full_descriptions": 0
   },
   "jobspy:75a6ec1c92addf72": {
-    "last_success": "2027-01-02T06:34:06.057803+00:00",
-    "raw": 2,
-    "unique": 2,
+    "last_success": "2027-01-02T16:20:34.711394+00:00",
+    "raw": 1,
+    "unique": 1,
     "qualified": 0,
-    "review": 1,
+    "review": 0,
     "rejected": 1,
-    "full_descriptions": 2
+    "full_descriptions": 1
   },
   "jobspy:7c683ac77a7891df": {
     "last_success": "2026-10-26T13:11:44.380239+00:00",
@@ -634,212 +634,6 @@
   "queue:linkedin_details": {
     "version": 1,
     "entries": {
-      "linkedin:1df5e6681dbb62cb33be200d": {
-        "job": {
-          "title": "Software Engineer II, Fullstack (App Experience)",
-          "company": "Affirm",
-          "location": "Salt Lake City, UT, USA",
-          "url": "https://www.linkedin.com/jobs/view/4456256772",
-          "platform": "Linkedin",
-          "date_posted": "2026-12-28T00:00:00+00:00",
-          "is_remote": null,
-          "description": "",
-          "job_id": "linkedin:1df5e6681dbb62cb33be200d",
-          "recruiter_email": "",
-          "is_priority_location": false,
-          "source_id": "li-4456256772",
-          "application_url": "",
-          "aliases": [
-            "d1567d941ed88acc"
-          ],
-          "source_urls": [
-            "https://www.linkedin.com/jobs/view/4456256772"
-          ],
-          "work_mode": "unknown",
-          "description_status": "missing",
-          "job_level": "",
-          "job_type": "",
-          "kind": "vacancy",
-          "source_title": "",
-          "source_description": "",
-          "posted_at": "2026-12-28T00:00:00+00:00",
-          "expires_at": "",
-          "first_seen_at": "2026-12-30T06:39:41.752195+00:00",
-          "last_seen_at": "2026-12-30T06:39:41.752196+00:00",
-          "date_source": "source",
-          "active_status": "unknown",
-          "candidate_locations": "",
-          "salary_min": null,
-          "salary_max": null,
-          "salary_currency": "",
-          "salary_interval": "",
-          "salary_text": "",
-          "salary_source": "unknown",
-          "query_id": "jobspy:9e2c0f814daaa3ea",
-          "search_track": "global_remote",
-          "evidence_warnings": [],
-          "decision": {}
-        },
-        "queued_at": "2026-12-30T06:41:01.123101+00:00",
-        "updated_at": "2027-01-02T06:34:06.748730+00:00",
-        "status": "pending",
-        "attempts": 2,
-        "last_attempt": "2027-01-02T06:34:06.748730+00:00",
-        "retry_after": "2027-01-02T09:34:06.748730+00:00"
-      },
-      "linkedin:4aba6f50a8dd2f619c83db1e": {
-        "job": {
-          "title": "Frontend Engineer",
-          "company": "Evlo AI",
-          "location": "New York, NY, USA",
-          "url": "https://www.linkedin.com/jobs/view/4506246242",
-          "platform": "Linkedin",
-          "date_posted": "2026-12-29T00:00:00+00:00",
-          "is_remote": null,
-          "description": "",
-          "job_id": "linkedin:4aba6f50a8dd2f619c83db1e",
-          "recruiter_email": "",
-          "is_priority_location": false,
-          "source_id": "li-4506246242",
-          "application_url": "",
-          "aliases": [
-            "276df668a2e67f20"
-          ],
-          "source_urls": [
-            "https://www.linkedin.com/jobs/view/4506246242"
-          ],
-          "work_mode": "unknown",
-          "description_status": "missing",
-          "job_level": "",
-          "job_type": "",
-          "kind": "vacancy",
-          "source_title": "",
-          "source_description": "",
-          "posted_at": "2026-12-29T00:00:00+00:00",
-          "expires_at": "",
-          "first_seen_at": "2026-12-31T17:16:28.562354+00:00",
-          "last_seen_at": "2026-12-31T17:16:28.562356+00:00",
-          "date_source": "source",
-          "active_status": "unknown",
-          "candidate_locations": "",
-          "salary_min": null,
-          "salary_max": null,
-          "salary_currency": "",
-          "salary_interval": "",
-          "salary_text": "",
-          "salary_source": "unknown",
-          "query_id": "jobspy:1e542372a7182cd4",
-          "search_track": "global_remote",
-          "evidence_warnings": [],
-          "decision": {}
-        },
-        "queued_at": "2026-12-30T06:41:01.123101+00:00",
-        "updated_at": "2026-12-31T17:16:52.772146+00:00",
-        "status": "pending",
-        "attempts": 0
-      },
-      "linkedin:aaadb5f717933987600d2b7c": {
-        "job": {
-          "title": "Web Developer",
-          "company": "Crossway",
-          "location": "USA",
-          "url": "https://www.linkedin.com/jobs/view/4506250472",
-          "platform": "Linkedin",
-          "date_posted": "2026-12-29T00:00:00+00:00",
-          "is_remote": null,
-          "description": "",
-          "job_id": "linkedin:aaadb5f717933987600d2b7c",
-          "recruiter_email": "",
-          "is_priority_location": false,
-          "source_id": "li-4506250472",
-          "application_url": "",
-          "aliases": [
-            "f352fede25a2c795"
-          ],
-          "source_urls": [
-            "https://www.linkedin.com/jobs/view/4506250472"
-          ],
-          "work_mode": "unknown",
-          "description_status": "missing",
-          "job_level": "",
-          "job_type": "",
-          "kind": "vacancy",
-          "source_title": "",
-          "source_description": "",
-          "posted_at": "2026-12-29T00:00:00+00:00",
-          "expires_at": "",
-          "first_seen_at": "2027-01-01T07:03:35.101384+00:00",
-          "last_seen_at": "2027-01-01T07:03:35.101385+00:00",
-          "date_source": "source",
-          "active_status": "unknown",
-          "candidate_locations": "",
-          "salary_min": null,
-          "salary_max": null,
-          "salary_currency": "",
-          "salary_interval": "",
-          "salary_text": "",
-          "salary_source": "unknown",
-          "query_id": "jobspy:932247cea50b10a7",
-          "search_track": "global_remote",
-          "evidence_warnings": [],
-          "decision": {}
-        },
-        "queued_at": "2026-12-30T06:41:01.123101+00:00",
-        "updated_at": "2027-01-01T07:03:53.993738+00:00",
-        "status": "pending",
-        "attempts": 0
-      },
-      "linkedin:aea41d51b5615957465950d0": {
-        "job": {
-          "title": "Backend Engineer",
-          "company": "Astra-l",
-          "location": "Only, TN, USA",
-          "url": "https://www.linkedin.com/jobs/view/4507330436",
-          "platform": "Linkedin",
-          "date_posted": "2026-12-30T00:00:00+00:00",
-          "is_remote": null,
-          "description": "",
-          "job_id": "linkedin:aea41d51b5615957465950d0",
-          "recruiter_email": "",
-          "is_priority_location": false,
-          "source_id": "li-4507330436",
-          "application_url": "",
-          "aliases": [
-            "386978e58b1f3600"
-          ],
-          "source_urls": [
-            "https://www.linkedin.com/jobs/view/4507330436"
-          ],
-          "work_mode": "unknown",
-          "description_status": "missing",
-          "job_level": "",
-          "job_type": "",
-          "kind": "vacancy",
-          "source_title": "",
-          "source_description": "",
-          "posted_at": "2026-12-30T00:00:00+00:00",
-          "expires_at": "",
-          "first_seen_at": "2027-01-02T06:33:38.631497+00:00",
-          "last_seen_at": "2027-01-02T06:33:38.631498+00:00",
-          "date_source": "source",
-          "active_status": "unknown",
-          "candidate_locations": "",
-          "salary_min": null,
-          "salary_max": null,
-          "salary_currency": "",
-          "salary_interval": "",
-          "salary_text": "",
-          "salary_source": "unknown",
-          "query_id": "jobspy:f49db42f7609e800",
-          "search_track": "global_remote",
-          "evidence_warnings": [],
-          "decision": {}
-        },
-        "queued_at": "2026-12-30T06:41:01.123101+00:00",
-        "updated_at": "2027-01-02T06:34:06.748730+00:00",
-        "status": "pending",
-        "attempts": 0
-      },
       "linkedin:3ecdb21a44acd25035709e30": {
         "job": {
           "title": "Software Engineer I - Backend | NextGen Engineering",
@@ -887,9 +681,11 @@
           "decision": {}
         },
         "queued_at": "2026-12-30T17:05:34.840993+00:00",
-        "updated_at": "2027-01-01T17:31:22.659921+00:00",
+        "updated_at": "2027-01-02T16:20:35.384847+00:00",
         "status": "pending",
-        "attempts": 0
+        "attempts": 1,
+        "last_attempt": "2027-01-02T16:20:35.384847+00:00",
+        "retry_after": "2027-01-02T19:20:35.384847+00:00"
       },
       "linkedin:6996d5ce90f97857e5e460f4": {
         "job": {
@@ -4870,14 +4666,14 @@
         "attempts": 0
       }
     },
-    "updated_at": "2027-01-02T06:34:06.748730+00:00"
+    "updated_at": "2027-01-02T16:20:35.384847+00:00"
   },
   "rotation:posts": {
-    "offset": 0,
-    "updated_at": "2027-01-02T06:35:06.439816+00:00"
+    "offset": 1,
+    "updated_at": "2027-01-02T16:20:49.228570+00:00"
   },
   "rozee:363d786037541af2cc10": {
-    "last_success": "2027-01-02T06:34:24.932902+00:00",
+    "last_success": "2027-01-02T16:20:41.210403+00:00",
     "unique": 40,
     "qualified": 0,
     "review": 1,
@@ -4885,7 +4681,7 @@
     "full_descriptions": 40
   },
   "rozee:7a5a27d54e497485cbac": {
-    "last_success": "2027-01-02T06:34:59.717584+00:00",
+    "last_success": "2027-01-02T16:20:45.308427+00:00",
     "unique": 40,
     "qualified": 0,
     "review": 0,
@@ -4893,15 +4689,15 @@
     "full_descriptions": 40
   },
   "rozee:b393f45444f6974489b2": {
-    "last_success": "2027-01-02T06:35:05.129063+00:00",
-    "unique": 40,
+    "last_success": "2027-01-02T16:20:45.540845+00:00",
+    "unique": 38,
     "qualified": 0,
     "review": 0,
-    "rejected": 40,
-    "full_descriptions": 40
+    "rejected": 38,
+    "full_descriptions": 38
   },
   "rozee:f84d3b15adbf76bcd46e": {
-    "last_success": "2027-01-01T17:31:32.344372+00:00",
+    "last_success": "2027-01-02T16:20:38.249669+00:00",
     "unique": 40,
     "qualified": 0,
     "review": 0,
